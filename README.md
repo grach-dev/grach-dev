@@ -1,6 +1,6 @@
-<img align="right" src="assets/cowboy-full.png" width="88" alt="Ковбой Easy">
+<img align="right" src="assets/campfire.png" width="160" alt="Ковбой Easy у костра">
 
-# Grachevskiy
+### Grachevskiy
 
 Я разрабатываю **[Easy для Windows](https://github.com/grach-dev/Easy)**. Начал с простой задачи — собрать управление YouTube, Discord и Telegram в одном окне. Сейчас в Easy можно ещё настроить персональный прокси для ChatGPT и Codex.
 
