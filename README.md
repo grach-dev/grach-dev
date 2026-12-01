@@ -1,4 +1,4 @@
-<img align="right" src="assets/campfire.png" width="160" alt="Ковбой Easy у костра">
+<img align="right" src="assets/campfire.png" width="260" alt="Ковбой Easy у костра">
 
 ### Grachevskiy
 
