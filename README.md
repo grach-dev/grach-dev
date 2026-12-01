@@ -1,4 +1,4 @@
-<img align="right" src="assets/cowboy.png" width="105" alt="Ковбой Easy">
+<img align="right" src="assets/cowboy-full.png" width="88" alt="Ковбой Easy">
 
 # Grachevskiy
 
